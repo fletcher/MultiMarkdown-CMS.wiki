@@ -1,0 +1,1 @@
+I recently installed MultiMarkdown-CMS on a Mac using [MAMP](http://www.mamp.info/en/index.html) (Mac, Apache, MySQL, PHP). I wanted to share my experiences since it may not be super obvious to everyone getting started.
