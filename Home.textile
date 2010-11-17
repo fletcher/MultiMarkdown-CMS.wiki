@@ -1,4 +1,4 @@
-# MultiMarkdown-CMS User's Guide #
+## MultiMarkdown-CMS User's Guide #
 
 This User's Guide is published as a [wiki](https://github.com/fletcher/MultiMarkdown-CMS/wiki) so that it can be
 edited by everyone. Please feel free to edit the document for any improvements
