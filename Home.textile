@@ -12,7 +12,7 @@ version of the manual
 
 * [[Introduction]]
 
-	* [[What Is Multimarkdown CMS]]
+ 	* [[What Is Multimarkdown CMS]]
 
 * Quickstart Guide to MultiMarkdown
 
