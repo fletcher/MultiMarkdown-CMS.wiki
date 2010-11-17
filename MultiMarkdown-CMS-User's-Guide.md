@@ -1,5 +1,3 @@
-## MultiMarkdown-CMS User's Guide #
-
 This User's Guide is published as a [wiki](https://github.com/fletcher/MultiMarkdown-CMS/wiki) so that it can be
 edited by everyone. Please feel free to edit the document for any improvements
 you feel are needed. 
@@ -11,21 +9,12 @@ built so that this repository can be used to create a properly formatted pdf
 version of the manual
 
 * [[Introduction]]
-
-        * [[What Is Multimarkdown CMS]]
-
+      * [[What Is Multimarkdown CMS]]
 * Quickstart Guide to MultiMarkdown
-
 * [[Installation on Windows with WAMP]]
-
 * [[Installation on Mac with MAMP]]
-
 * Technical Issues
-
 * Acknowledgments
-
 * Known Issues
-
 * Things to Do
-
 * Version History
