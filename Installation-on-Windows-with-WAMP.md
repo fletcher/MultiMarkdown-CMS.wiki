@@ -1,0 +1,1 @@
+I recently had a few issues installing MultiMarkdown-CMS on Windows and [WAMPServer](http://www.wampserver.com/en/) (Windows Apache MySQL & PHP).  I wanted to share my experiences since it may not be super obvious to everyone getting started. 
